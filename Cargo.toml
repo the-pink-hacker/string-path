@@ -1,0 +1,14 @@
+[package]
+name = "string-path"
+version = "0.1.0"
+description = "Path and PathBuf but implemented with str and String instead of OsStr and OsString"
+authors = [ "ThePinkHacker" ]
+license = "MIT/Apache-2.0"
+repository = "https://github.com/the-pink-hacker/string-path"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0.219", features = ["derive"], optional = true }
+
+[features]
+serde = ["dep:serde"]
